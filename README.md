@@ -81,6 +81,9 @@ Challenge/Solution format.
 - [#9122](https://github.com/google-deepmind/formal-conjectures/pull/9122): Stephan's conjecture
   on unlabeled alternating octopuses (OEIS A091467 and A091468), defined combinatorially with
   kernel-checked small-case enumerations.
+- [#9129](https://github.com/google-deepmind/formal-conjectures/pull/9129): Stephan's conjecture
+  on flip edges between zonotopal tilings of the unary zonotope of codimension three (OEIS
+  A060621), with kernel-checked tilings and flip counts up to dimension two.
 - Issues [#8744](https://github.com/google-deepmind/formal-conjectures/issues/8744) (WOWII
   conjectures 189 and 199: no counterexample on at most 11 vertices) and
   [#8766](https://github.com/google-deepmind/formal-conjectures/issues/8766) (OEIS/224,
