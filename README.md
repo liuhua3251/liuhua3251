@@ -35,6 +35,14 @@ Challenge/Solution format.
   generating functions are theorems. As of December 2026 the identity is still listed as a
   conjecture in the paper and in the OEIS; the repository lists two earlier Lean proofs, which take
   the sequences as given by formulas.
+- [oeis-a091468-alternating-octopi](https://github.com/liuhua3251/oeis-a091468-alternating-octopi):
+  OEIS A091468, enumerative combinatorics. Conjecture 86 of Ralf Stephan's list (2004): the number
+  of unlabeled alternating octopuses with n black and n white nodes is three times the number of
+  necklaces with n black and n white beads, minus two. Octopuses are defined as cycles of tentacles
+  and, equivalently, as isomorphism classes of functional digraphs; the proof goes from the objects
+  through closed walks and Burnside's lemma, and also gives the whole table A091467 and its
+  generating function. The OEIS has listed the formula as proved since August 2026 (Y. Xu, from
+  the generating function).
 
 #### Tooling
 
@@ -70,6 +78,9 @@ Challenge/Solution format.
 - [#9055](https://github.com/google-deepmind/formal-conjectures/pull/9055): proof of the
   four-cycle branch of Written on the Wall II Conjecture 133 and sharpness on the Petersen graph,
   accompanied by an exhaustive census of all 143,128 connected C₄-free graphs up to order 12.
+- [#9122](https://github.com/google-deepmind/formal-conjectures/pull/9122): Stephan's conjecture
+  on unlabeled alternating octopuses (OEIS A091467 and A091468), defined combinatorially with
+  kernel-checked small-case enumerations.
 - Issues [#8744](https://github.com/google-deepmind/formal-conjectures/issues/8744) (WOWII
   conjectures 189 and 199: no counterexample on at most 11 vertices) and
   [#8766](https://github.com/google-deepmind/formal-conjectures/issues/8766) (OEIS/224,
