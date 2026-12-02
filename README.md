@@ -5,8 +5,9 @@ write tooling for checking such formalizations on small machines.
 
 #### Formalized mathematics in Lean 4
 
-Each repository proves, verbatim, statements recorded as `research solved` in
-[google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures).
+Each repository proves, verbatim, statements recorded in
+[google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures):
+`research solved` results and the lemmas that support them.
 The proofs contain no `sorry`, use only the axioms `propext`, `Classical.choice` and
 `Quot.sound`, and are accepted by three independent kernels (Lean, NanoDa and con-ron) through
 `lake comparator`. They follow the [Palomar Registry](https://palomar-registry.org/)
@@ -22,6 +23,11 @@ Challenge/Solution format.
 - [erdos-623-erdos-hajnal](https://github.com/liuhua3251/erdos-623-erdos-hajnal):
   Erdős Problem 623, set theory. The Erdős–Hajnal set-mapping theorem: if ℵ₀ ≤ |X| < ℵ_ω, some
   map f from the finite subsets of X to X has f(A) ∉ A and no infinite independent set.
+- [oeis-a000224-ordowski](https://github.com/liuhua3251/oeis-a000224-ordowski):
+  OEIS A000224, number theory. Closed forms for the number a(n) of squares modulo n at prime
+  powers, and Ordowski's conjecture (for n > 1, n² ≡ 1 mod a(n)(a(n) − 1) exactly when n is an
+  odd prime) for even n, prime powers and products of two distinct primes. The two-prime case
+  ends with a kernel-checked search over 1860 pairs.
 
 #### Tooling
 
@@ -40,6 +46,10 @@ Challenge/Solution format.
   recorded as independent of ZFC, with the Erdős–Hajnal theorem below ℵ_ω as a solved variant.
 - [#8765](https://github.com/google-deepmind/formal-conjectures/pull/8765): Hadamard matrices,
   Williamson matrices and the Williamson conjecture, which fails at order 35.
+- [#9006](https://github.com/google-deepmind/formal-conjectures/pull/9006): Green's Open
+  Problem 11, on sets of integers with no 3-term progression whose common difference is a square
+  minus one or a prime minus one, with the Altman–Sawhney and Tao–Teräväinen bounds as solved
+  variants.
 - Issues [#8744](https://github.com/google-deepmind/formal-conjectures/issues/8744) (WOWII
   conjectures 189 and 199: no counterexample on at most 11 vertices) and
   [#8766](https://github.com/google-deepmind/formal-conjectures/issues/8766) (OEIS/224,
