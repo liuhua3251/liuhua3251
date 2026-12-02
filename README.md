@@ -43,6 +43,10 @@ Challenge/Solution format.
   projects, runs the registry's checks locally one Lean process at a time (for 8 GB machines),
   writes `type_of%` transfer checks against formal-conjectures, and implements the registry's
   submission protocol. Python standard library only.
+- [lean-conjecture-radar](https://github.com/liuhua3251/lean-conjecture-radar): a zero-dependency
+  CLI and single-file searchable HTML dashboard that indexes a `formal-conjectures` checkout and
+  cross-checks open `up-for-grabs` issues and unsolved proof placeholders against GitHub PRs, the
+  Palomar Registry and public proof aggregators.
 
 #### Upstream contributions to google-deepmind/formal-conjectures
 
@@ -57,6 +61,15 @@ Challenge/Solution format.
   Problem 11, on sets of integers with no 3-term progression whose common difference is a square
   minus one or a prime minus one, with the Altman–Sawhney and Tao–Teräväinen bounds as solved
   variants.
+- [#9025](https://github.com/google-deepmind/formal-conjectures/pull/9025): Stephan's conjecture
+  on minimax trees (OEIS A080795 and A006154), defined combinatorially with proved small-case
+  enumerations.
+- [#9054](https://github.com/google-deepmind/formal-conjectures/pull/9054): Joel David Hamkins's
+  superstable-pattern question for Conway's Game of Life (MathOverflow 132687), with kernel-checked
+  finite-board transitions showing the 2×2 block is not superstable.
+- [#9055](https://github.com/google-deepmind/formal-conjectures/pull/9055): proof of the
+  four-cycle branch of Written on the Wall II Conjecture 133 and sharpness on the Petersen graph,
+  accompanied by an exhaustive census of all 143,128 connected C₄-free graphs up to order 12.
 - Issues [#8744](https://github.com/google-deepmind/formal-conjectures/issues/8744) (WOWII
   conjectures 189 and 199: no counterexample on at most 11 vertices) and
   [#8766](https://github.com/google-deepmind/formal-conjectures/issues/8766) (OEIS/224,
