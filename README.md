@@ -1,13 +1,13 @@
 ### liuhua
 
-I formalize solved problems from the mathematical literature in Lean 4 and Mathlib, and I
-write tooling for checking such formalizations on small machines.
+I formalize problems from the mathematical literature in Lean 4 and Mathlib, and I write tooling
+for checking such formalizations on small machines.
 
 #### Formalized mathematics in Lean 4
 
 Each repository proves, verbatim, statements recorded in
-[google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures):
-`research solved` results and the lemmas that support them.
+[google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures) or
+prepared for it: `research solved` results and the lemmas that support them.
 The proofs contain no `sorry`, use only the axioms `propext`, `Classical.choice` and
 `Quot.sound`, and are accepted by three independent kernels (Lean, NanoDa and con-ron) through
 `lake comparator`. They follow the [Palomar Registry](https://palomar-registry.org/)
@@ -28,6 +28,13 @@ Challenge/Solution format.
   powers, and Ordowski's conjecture (for n > 1, n² ≡ 1 mod a(n)(a(n) − 1) exactly when n is an
   odd prime) for even n, prime powers and products of two distinct primes. The two-prime case
   ends with a kernel-checked search over 1860 pairs.
+- [oeis-a080795-minimax-trees](https://github.com/liuhua3251/oeis-a080795-minimax-trees):
+  OEIS A080795, enumerative combinatorics. Conjecture 85 of Ralf Stephan's list (2004): the number
+  of minimax trees on 2n nodes is 2ⁿ times the number of ordered partitions of a 2n-set into odd
+  parts (A006154). Both sequences are defined by the objects that they count; their recurrences and
+  generating functions are theorems. As of December 2026 the identity is still listed as a
+  conjecture in the paper and in the OEIS; the repository lists two earlier Lean proofs, which take
+  the sequences as given by formulas.
 
 #### Tooling
 
