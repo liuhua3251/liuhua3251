@@ -88,6 +88,13 @@ Challenge/Solution format.
   Problem 8, on quantitative bounds for the arithmetic removal lemma for sum-free sets, with
   Green's qualitative lemma, the Fox / Král'–Serra–Vena tower bound and the Behrend-type lower
   bound as solved variants.
+- [#9165](https://github.com/google-deepmind/formal-conjectures/pull/9165): Green's Open
+  Problem 67, on Waring's problem for polynomials over finite fields, recording Sawin's uniform
+  linear bound together with the Liu–Wooley and Hase-Liu bounds and the prime-field question for
+  k < p < 2k.
+- [#9166](https://github.com/google-deepmind/formal-conjectures/pull/9166): Green's Open
+  Problem 90, formalizing the Ma–Tang–Xu o(log p) threshold for almost affine invariant subsets of
+  prime fields of asymptotic density 1/2.
 - Issues [#8744](https://github.com/google-deepmind/formal-conjectures/issues/8744) (WOWII
   conjectures 189 and 199: no counterexample on at most 11 vertices) and
   [#8766](https://github.com/google-deepmind/formal-conjectures/issues/8766) (OEIS/224,
