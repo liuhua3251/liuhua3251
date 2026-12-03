@@ -92,6 +92,10 @@ Challenge/Solution format.
   Problem 67, on Waring's problem for polynomials over finite fields, recording Sawin's uniform
   linear bound together with the Liu–Wooley and Hase-Liu bounds and the prime-field question for
   k < p < 2k.
+- [#9169](https://github.com/google-deepmind/formal-conjectures/pull/9169): Green's Open
+  Problem 89, on subspace density stability in binary vector spaces across codimension-one
+  subspaces, with Manners' exponential bound and the Iyer–Whitmeyer majority lower bound as solved
+  variants.
 - [#9166](https://github.com/google-deepmind/formal-conjectures/pull/9166): Green's Open
   Problem 90, formalizing the Ma–Tang–Xu o(log p) threshold for almost affine invariant subsets of
   prime fields of asymptotic density 1/2.
