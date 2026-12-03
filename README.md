@@ -19,7 +19,8 @@ Challenge/Solution format.
   threshold is sharp, as the complement of the corona of K_m shows.
 - [erdos-531-folkman-lower-bound](https://github.com/liuhua3251/erdos-531-folkman-lower-bound):
   Erdős Problem 531, Ramsey theory and additive combinatorics. Folkman's theorem, and the
-  Erdős–Spencer lower bound F(k) ≥ 2^(c·k²/log k) for the two-colour Folkman number.
+  Erdős–Spencer lower bound F(k) ≥ 2^(c·k²/log k) for the two-colour Folkman number. Registered as
+  [PALOMAR-2026-12-03-000031](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000031&version=1).
 - [erdos-623-erdos-hajnal](https://github.com/liuhua3251/erdos-623-erdos-hajnal):
   Erdős Problem 623, set theory. The Erdős–Hajnal set-mapping theorem: if ℵ₀ ≤ |X| < ℵ_ω, some
   map f from the finite subsets of X to X has f(A) ∉ A and no infinite independent set.
@@ -115,6 +116,10 @@ Challenge/Solution format.
 - [#9166](https://github.com/google-deepmind/formal-conjectures/pull/9166): Green's Open
   Problem 90, formalizing the Ma–Tang–Xu o(log p) threshold for almost affine invariant subsets of
   prime fields of asymptotic density 1/2.
+- [#9192](https://github.com/google-deepmind/formal-conjectures/pull/9192): Kourovka Notebook
+  Problem 1.20, on groups whose lattice of normal subgroups is first-order definable in the lattice
+  of all subgroups, with Dedekind groups, simple groups and groups of order pq settled and S₃ shown
+  not to be such a group.
 - Issues [#8744](https://github.com/google-deepmind/formal-conjectures/issues/8744) (WOWII
   conjectures 189 and 199: no counterexample on at most 11 vertices) and
   [#8766](https://github.com/google-deepmind/formal-conjectures/issues/8766) (OEIS/224,
