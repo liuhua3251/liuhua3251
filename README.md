@@ -97,9 +97,17 @@ Challenge/Solution format.
   Problem 67, on Waring's problem for polynomials over finite fields, recording Sawin's uniform
   linear bound together with the Liu–Wooley and Hase-Liu bounds and the prime-field question for
   k < p < 2k.
+- [#9176](https://github.com/google-deepmind/formal-conjectures/pull/9176): Green's Open
+  Problem 79, on O(n log n) total-variation mixing of random walks on random generators of the
+  alternating group A_n, with Dixon's random generation theorem and a proved finite counting lower
+  bound.
 - [#9171](https://github.com/google-deepmind/formal-conjectures/pull/9171): Green's Open
   Problem 80, formalizing computable bounds in the Breuillard–Green–Tao structure theorem for
   approximate groups alongside the qualitative theorem and the K = 1 subgroup case.
+- [#9177](https://github.com/google-deepmind/formal-conjectures/pull/9177): Green's Open
+  Problem 83, formalizing the inverse Littlewood problem via Bloom–Green Conjecture 6.1 on signed
+  sums of arithmetic progressions, alongside the McGehee–Pigno–Smith / Konyagin lower bound and
+  interval asymptotics.
 - [#9169](https://github.com/google-deepmind/formal-conjectures/pull/9169): Green's Open
   Problem 89, on subspace density stability in binary vector spaces across codimension-one
   subspaces, with Manners' exponential bound and the Iyer–Whitmeyer majority lower bound as solved
