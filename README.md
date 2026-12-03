@@ -88,10 +88,18 @@ Challenge/Solution format.
   Problem 8, on quantitative bounds for the arithmetic removal lemma for sum-free sets, with
   Green's qualitative lemma, the Fox / Král'–Serra–Vena tower bound and the Behrend-type lower
   bound as solved variants.
+- [#9170](https://github.com/google-deepmind/formal-conjectures/pull/9170): Green's Open
+  Problem 20, on finite-logarithmic density bounds for multidimensional Szemerédi configurations
+  (squares in finite vector spaces and integer grids, and 3D corners), deriving the qualitative
+  integer-grid bound from Erdős Problem 658 alongside the Jaber–Liu–Lovett–Ostuni–Sawhney and
+  Peluse bounds.
 - [#9165](https://github.com/google-deepmind/formal-conjectures/pull/9165): Green's Open
   Problem 67, on Waring's problem for polynomials over finite fields, recording Sawin's uniform
   linear bound together with the Liu–Wooley and Hase-Liu bounds and the prime-field question for
   k < p < 2k.
+- [#9171](https://github.com/google-deepmind/formal-conjectures/pull/9171): Green's Open
+  Problem 80, formalizing computable bounds in the Breuillard–Green–Tao structure theorem for
+  approximate groups alongside the qualitative theorem and the K = 1 subgroup case.
 - [#9169](https://github.com/google-deepmind/formal-conjectures/pull/9169): Green's Open
   Problem 89, on subspace density stability in binary vector spaces across codimension-one
   subspaces, with Manners' exponential bound and the Iyer–Whitmeyer majority lower bound as solved
