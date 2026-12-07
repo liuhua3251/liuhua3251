@@ -16,7 +16,8 @@ Challenge/Solution format.
 - [erdos-611-clique-transversal](https://github.com/liuhua3251/erdos-611-clique-transversal):
   Erdős Problem 611, graph theory. The Bollobás–Erdős theorem: if every maximal clique of an
   n-vertex graph has at least n + 3 − 2√n vertices, then one vertex lies in all of them. The
-  threshold is sharp, as the complement of the corona of K_m shows.
+  threshold is sharp, as the complement of the corona of K_m shows. Registered as
+  [PALOMAR-2026-12-07-000033](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000033&version=1).
 - [erdos-531-folkman-lower-bound](https://github.com/liuhua3251/erdos-531-folkman-lower-bound):
   Erdős Problem 531, Ramsey theory and additive combinatorics. Folkman's theorem, and the
   Erdős–Spencer lower bound F(k) ≥ 2^(c·k²/log k) for the two-colour Folkman number. Registered as
@@ -35,7 +36,8 @@ Challenge/Solution format.
   parts (A006154). Both sequences are defined by the objects that they count; their recurrences and
   generating functions are theorems. As of December 2026 the identity is still listed as a
   conjecture in the paper and in the OEIS; the repository lists two earlier Lean proofs, which take
-  the sequences as given by formulas.
+  the sequences as given by formulas. Registered as
+  [PALOMAR-2026-12-07-000032](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000032&version=1).
 - [oeis-a091468-alternating-octopi](https://github.com/liuhua3251/oeis-a091468-alternating-octopi):
   OEIS A091468, enumerative combinatorics. Conjecture 86 of Ralf Stephan's list (2004): the number
   of unlabeled alternating octopuses with n black and n white nodes is three times the number of
