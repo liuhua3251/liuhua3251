@@ -123,6 +123,19 @@ Challenge/Solution format.
   Problem 1.20, on groups whose lattice of normal subgroups is first-order definable in the lattice
   of all subgroups, with Dedekind groups, simple groups and groups of order pq settled and S₃ shown
   not to be such a group.
+- [#9690](https://github.com/google-deepmind/formal-conjectures/pull/9690): Vitushkin's
+  conjecture on analytic capacity, Favard length and pure unrectifiability, recording the
+  Mattila–Melnikov–Verdera, David, Tolsa and Jones–Murai results alongside the remaining open
+  positive-Favard-length direction.
+- [#9691](https://github.com/google-deepmind/formal-conjectures/pull/9691): Open Quantum Problem
+  39, on whether POVMs lower the steering threshold below projective measurements for two-qubit
+  and higher-dimensional Werner states.
+- [#9692](https://github.com/google-deepmind/formal-conjectures/pull/9692): Open Quantum Problem
+  26, on pure-qubit projective vs. general quantum bounds (Vértesi–Pál and Masanes) and proper
+  tight Bell inequalities without quantum violation (Almeida et al. GYNI and the bipartite open case).
+- [#9693](https://github.com/google-deepmind/formal-conjectures/pull/9693): Open Quantum Problem
+  24, on secret-key distillation from entangled states and PPT bound entanglement via LOCC and
+  private states.
 - Issues [#8744](https://github.com/google-deepmind/formal-conjectures/issues/8744) (WOWII
   conjectures 189 and 199: no counterexample on at most 11 vertices) and
   [#8766](https://github.com/google-deepmind/formal-conjectures/issues/8766) (OEIS/224,
