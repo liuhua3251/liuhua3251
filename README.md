@@ -24,7 +24,8 @@ Challenge/Solution format.
   [PALOMAR-2026-12-03-000031](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000031&version=1).
 - [erdos-623-erdos-hajnal](https://github.com/liuhua3251/erdos-623-erdos-hajnal):
   Erdős Problem 623, set theory. The Erdős–Hajnal set-mapping theorem: if ℵ₀ ≤ |X| < ℵ_ω, some
-  map f from the finite subsets of X to X has f(A) ∉ A and no infinite independent set.
+  map f from the finite subsets of X to X has f(A) ∉ A and no infinite independent set. Registered as
+  [PALOMAR-2026-12-08-000007](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-08-000007&version=1).
 - [oeis-a000224-ordowski](https://github.com/liuhua3251/oeis-a000224-ordowski):
   OEIS A000224, number theory. Closed forms for the number a(n) of squares modulo n at prime
   powers, and Ordowski's conjecture (for n > 1, n² ≡ 1 mod a(n)(a(n) − 1) exactly when n is an
