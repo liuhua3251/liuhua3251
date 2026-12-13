@@ -13,6 +13,10 @@ The proofs contain no `sorry`, use only the axioms `propext`, `Classical.choice`
 `lake comparator`. They follow the [Palomar Registry](https://palomar-registry.org/)
 Challenge/Solution format.
 
+- [erdos-44-sidon-lower-bound](https://github.com/liuhua3251/erdos-44-sidon-lower-bound):
+  Erdős Problem 44, additive combinatorics. Standalone Lean 4 proof of the Bose–Chowla and
+  Bertrand-postulate lower bound $f(N) \ge \lfloor \sqrt{N/2} \rfloor$ for Sidon sets,
+  linked from [google-deepmind/formal-conjectures#9819](https://github.com/google-deepmind/formal-conjectures/pull/9819).
 - [erdos-611-clique-transversal](https://github.com/liuhua3251/erdos-611-clique-transversal):
   Erdős Problem 611, graph theory. The Bollobás–Erdős theorem: if every maximal clique of an
   n-vertex graph has at least n + 3 − 2√n vertices, then one vertex lies in all of them. The
@@ -30,7 +34,8 @@ Challenge/Solution format.
   OEIS A000224, number theory. Closed forms for the number a(n) of squares modulo n at prime
   powers, and Ordowski's conjecture (for n > 1, n² ≡ 1 mod a(n)(a(n) − 1) exactly when n is an
   odd prime) for even n, prime powers and products of two distinct primes. The two-prime case
-  ends with a kernel-checked search over 1860 pairs.
+  ends with a kernel-checked search over 1860 pairs. Registered as
+  [PALOMAR-2026-12-08-000056](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-08-000056&version=1).
 - [oeis-a080795-minimax-trees](https://github.com/liuhua3251/oeis-a080795-minimax-trees):
   OEIS A080795, enumerative combinatorics. Conjecture 85 of Ralf Stephan's list (2004): the number
   of minimax trees on 2n nodes is 2ⁿ times the number of ordered partitions of a 2n-set into odd
@@ -46,7 +51,8 @@ Challenge/Solution format.
   and, equivalently, as isomorphism classes of functional digraphs; the proof goes from the objects
   through closed walks and Burnside's lemma, and also gives the whole table A091467 and its
   generating function. The OEIS has listed the formula as proved since August 2026 (Y. Xu, from
-  the generating function).
+  the generating function). Registered as
+  [PALOMAR-2026-12-08-000055](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-08-000055&version=1).
 
 #### Tooling
 
@@ -66,7 +72,8 @@ Challenge/Solution format.
   the two-colour Folkman number, with Folkman's theorem and the Erdős–Spencer and
   Balogh–Eberhard–Narayanan–Treglown–Wagner bounds as solved variants.
 - [#8764](https://github.com/google-deepmind/formal-conjectures/pull/8764): Erdős Problem 623,
-  recorded as independent of ZFC, with the Erdős–Hajnal theorem below ℵ_ω as a solved variant.
+  recorded as open and independent of ZFC, with the Erdős–Hajnal theorem below ℵ_ω linked as a
+  solved variant via [PALOMAR-2026-12-08-000007](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-08-000007&version=1).
 - [#8765](https://github.com/google-deepmind/formal-conjectures/pull/8765): Hadamard matrices,
   Williamson matrices and the Williamson conjecture, which fails at order 35.
 - [#9006](https://github.com/google-deepmind/formal-conjectures/pull/9006): Green's Open
@@ -75,7 +82,8 @@ Challenge/Solution format.
   variants.
 - [#9025](https://github.com/google-deepmind/formal-conjectures/pull/9025): Stephan's conjecture
   on minimax trees (OEIS A080795 and A006154), defined combinatorially with proved small-case
-  enumerations.
+  enumerations (closed under upstream OEIS policy `#9132`; full proof registered as
+  [PALOMAR-2026-12-07-000032](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000032&version=1)).
 - [#9054](https://github.com/google-deepmind/formal-conjectures/pull/9054): Joel David Hamkins's
   superstable-pattern question for Conway's Game of Life (MathOverflow 132687), with kernel-checked
   finite-board transitions showing the 2×2 block is not superstable.
@@ -84,7 +92,8 @@ Challenge/Solution format.
   accompanied by an exhaustive census of all 143,128 connected C₄-free graphs up to order 12.
 - [#9122](https://github.com/google-deepmind/formal-conjectures/pull/9122): Stephan's conjecture
   on unlabeled alternating octopuses (OEIS A091467 and A091468), defined combinatorially with
-  kernel-checked small-case enumerations.
+  kernel-checked small-case enumerations (closed under upstream OEIS policy `#9132`; full proof
+  registered as [PALOMAR-2026-12-08-000055](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-08-000055&version=1)).
 - [#9129](https://github.com/google-deepmind/formal-conjectures/pull/9129): Stephan's conjecture
   on flip edges between zonotopal tilings of the unary zonotope of codimension three (OEIS
   A060621), with kernel-checked tilings and flip counts up to dimension two.
@@ -119,10 +128,12 @@ Challenge/Solution format.
 - [#9166](https://github.com/google-deepmind/formal-conjectures/pull/9166): Green's Open
   Problem 90, formalizing the Ma–Tang–Xu o(log p) threshold for almost affine invariant subsets of
   prime fields of asymptotic density 1/2.
-- [#9192](https://github.com/google-deepmind/formal-conjectures/pull/9192): Kourovka Notebook
-  Problem 1.20, on groups whose lattice of normal subgroups is first-order definable in the lattice
-  of all subgroups, with Dedekind groups, simple groups and groups of order pq settled and S₃ shown
-  not to be such a group.
+- [#9192](https://github.com/google-deepmind/formal-conjectures/pull/9192) *(merged)*: Kourovka
+  Notebook Problem 1.20, on groups whose lattice of normal subgroups is first-order definable in
+  the lattice of all subgroups, with Dedekind groups, simple groups and groups of order pq settled
+  and S₃ shown not to be such a group.
+- [#9701](https://github.com/google-deepmind/formal-conjectures/pull/9701) *(merged)*: finiteness
+  of minimal primes in every base via Higman's lemma (`Wikipedia/MinimalPrime`).
 - [#9690](https://github.com/google-deepmind/formal-conjectures/pull/9690): Vitushkin's
   conjecture on analytic capacity, Favard length and pure unrectifiability, recording the
   Mattila–Melnikov–Verdera, David, Tolsa and Jones–Murai results alongside the remaining open
@@ -136,6 +147,12 @@ Challenge/Solution format.
 - [#9693](https://github.com/google-deepmind/formal-conjectures/pull/9693): Open Quantum Problem
   24, on secret-key distillation from entangled states and PPT bound entanglement via LOCC and
   private states.
+- [#9818](https://github.com/google-deepmind/formal-conjectures/pull/9818): Erdős Problem 712,
+  Katona–Nemetz–Simonovits averaging and convergence proof for the hypergraph Turán density
+  limit.
+- [#9819](https://github.com/google-deepmind/formal-conjectures/pull/9819): Erdős Problem 44,
+  linking the Sidon set lower bound in
+  [erdos-44-sidon-lower-bound](https://github.com/liuhua3251/erdos-44-sidon-lower-bound).
 - Issues [#8744](https://github.com/google-deepmind/formal-conjectures/issues/8744) (WOWII
   conjectures 189 and 199: no counterexample on at most 11 vertices) and
   [#8766](https://github.com/google-deepmind/formal-conjectures/issues/8766) (OEIS/224,
