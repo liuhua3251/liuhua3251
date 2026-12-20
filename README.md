@@ -13,6 +13,12 @@ The proofs contain no `sorry`, use only the axioms `propext`, `Classical.choice`
 `lake comparator`. They follow the [Palomar Registry](https://palomar-registry.org/)
 Challenge/Solution format.
 
+- [erdos-1127-davies](https://github.com/liuhua3251/erdos-1127-davies):
+  Erdős Problem 1127, set theory and discrete geometry. Davies's theorem (1972): assuming the
+  continuum hypothesis (𝔠 = ℵ₁), the Euclidean plane ℝ² can be partitioned into countably many
+  sets each having pairwise distinct distances, proved via an ω₁-filtration of countable
+  square-root-closed subfields without algebraic closures. Registered as
+  [PALOMAR-2026-12-20-000011](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000011&version=1).
 - [erdos-44-sidon-lower-bound](https://github.com/liuhua3251/erdos-44-sidon-lower-bound):
   Erdős Problem 44, additive combinatorics. Standalone Lean 4 proof of the Bose–Chowla and
   Bertrand-postulate lower bound $f(N) \ge \lfloor \sqrt{N/2} \rfloor$ for Sidon sets,
@@ -84,9 +90,9 @@ Challenge/Solution format.
   on minimax trees (OEIS A080795 and A006154), defined combinatorially with proved small-case
   enumerations (closed under upstream OEIS policy `#9132`; full proof registered as
   [PALOMAR-2026-12-07-000032](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000032&version=1)).
-- [#9054](https://github.com/google-deepmind/formal-conjectures/pull/9054): Joel David Hamkins's
-  superstable-pattern question for Conway's Game of Life (MathOverflow 132687), with kernel-checked
-  finite-board transitions showing the 2×2 block is not superstable.
+- [#9054](https://github.com/google-deepmind/formal-conjectures/pull/9054) *(merged)*: Joel David
+  Hamkins's superstable-pattern question for Conway's Game of Life (MathOverflow 132687), with
+  kernel-checked finite-board transitions showing the 2×2 block is not superstable.
 - [#9055](https://github.com/google-deepmind/formal-conjectures/pull/9055): proof of the
   four-cycle branch of Written on the Wall II Conjecture 133 and sharpness on the Petersen graph,
   accompanied by an exhaustive census of all 143,128 connected C₄-free graphs up to order 12.
@@ -106,7 +112,7 @@ Challenge/Solution format.
   (squares in finite vector spaces and integer grids, and 3D corners), deriving the qualitative
   integer-grid bound from Erdős Problem 658 alongside the Jaber–Liu–Lovett–Ostuni–Sawhney and
   Peluse bounds.
-- [#9165](https://github.com/google-deepmind/formal-conjectures/pull/9165): Green's Open
+- [#9165](https://github.com/google-deepmind/formal-conjectures/pull/9165) *(merged)*: Green's Open
   Problem 67, on Waring's problem for polynomials over finite fields, recording Sawin's uniform
   linear bound together with the Liu–Wooley and Hase-Liu bounds and the prime-field question for
   k < p < 2k.
