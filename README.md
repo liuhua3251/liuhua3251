@@ -74,8 +74,8 @@ Challenge/Solution format.
 
 #### Upstream contributions to google-deepmind/formal-conjectures
 
-- [#8743](https://github.com/google-deepmind/formal-conjectures/pull/8743): Erdős Problem 531,
-  the two-colour Folkman number, with Folkman's theorem and the Erdős–Spencer and
+- [#8743](https://github.com/google-deepmind/formal-conjectures/pull/8743) *(merged)*: Erdős Problem
+  531, the two-colour Folkman number, with Folkman's theorem and the Erdős–Spencer and
   Balogh–Eberhard–Narayanan–Treglown–Wagner bounds as solved variants.
 - [#8764](https://github.com/google-deepmind/formal-conjectures/pull/8764): Erdős Problem 623,
   recorded as open and independent of ZFC, with the Erdős–Hajnal theorem below ℵ_ω linked as a
