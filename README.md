@@ -13,6 +13,12 @@ The proofs contain no `sorry`, use only the axioms `propext`, `Classical.choice`
 `lake comparator`. They follow the [Palomar Registry](https://palomar-registry.org/)
 Challenge/Solution format.
 
+- [erdos-834-hypergraph-critical](https://github.com/liuhua3251/erdos-834-hypergraph-critical):
+  Erdős Problem 834, Part (ii), hypergraph coloring and combinatorics. Explicit 3-uniform
+  hypergraph on 9 vertices with 22 edges, chromatic number 3, edge- and vertex-criticality for
+  2-colorability, and minimum vertex degree 7 (Lean 4 / Mathlib `v4.36.0`, accepted by Lean,
+  NanoDa and con-ron kernels). Registered as
+  [PALOMAR-2026-12-25-000235](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000235&version=1).
 - [erdos-902-schutte-tournaments](https://github.com/liuhua3251/erdos-902-schutte-tournaments):
   Erdős Problem 902, graph theory and combinatorics. Erdős's inductive lower bound
   $2^{n+1} - 1 \le f(n)$ for Schütte's tournament property $S_n$, existence of an
