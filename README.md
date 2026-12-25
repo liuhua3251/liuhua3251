@@ -83,6 +83,12 @@ Challenge/Solution format.
 - [lean-sorry-tracker](https://github.com/liuhua3251/lean-sorry-tracker) (`v0.1.0`): a
   zero-dependency Lean 4 proof-completion tracker with git-history burndown SVG charts, PR delta
   checks, Shields.io endpoint JSON/SVG badges, and composite GitHub Action.
+- [lean-mathlib-audit](https://github.com/liuhua3251/lean-mathlib-audit) (`v0.1.0`): a
+  zero-dependency Lean 4.33↔4.36 / Mathlib deprecation & Palomar portability linter (21 rules),
+  safe autofixer (`--dry-run`/`--apply`), and composite GitHub Action.
+- [lean-ci-matrix](https://github.com/liuhua3251/lean-ci-matrix) (`v0.1.0`): a zero-dependency
+  Lean 4 / Palomar GitHub Actions workflow generator, SHA-pin checker, and CI-trap auditor (zero
+  PyYAML) with composite GitHub Action.
 
 #### Upstream contributions to google-deepmind/formal-conjectures
 
