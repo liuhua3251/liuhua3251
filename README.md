@@ -13,6 +13,12 @@ The proofs contain no `sorry`, use only the axioms `propext`, `Classical.choice`
 `lake comparator`. They follow the [Palomar Registry](https://palomar-registry.org/)
 Challenge/Solution format.
 
+- [erdos-1090-monochromatic-lines](https://github.com/liuhua3251/erdos-1090-monochromatic-lines):
+  Erdős Problem 1090, Ramsey theory and discrete geometry. Every 2-coloring of a sufficiently
+  large finite planar point set contains a monochromatic collinear k-set with no extra points of
+  the set on its line, proved via Hales–Jewett and an explicit ternary-exponent moment projection
+  (Lean 4 / Mathlib `v4.36.0`, accepted by Lean, NanoDa and con-ron kernels). Registered as
+  [PALOMAR-2026-12-25-000175](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000175&version=1).
 - [erdos-1125-kemperman-monotonicity](https://github.com/liuhua3251/erdos-1125-kemperman-monotonicity):
   Erdős Problem 1125, real analysis and functional inequalities. Kemperman's monotonicity theorem
   for midpoint-convex / Jensen-type inequalities (Lean 4 / Mathlib `v4.36.0`, accepted by Lean,
