@@ -62,15 +62,27 @@ Challenge/Solution format.
 
 #### Tooling
 
-- [palomar-lean-kit](https://github.com/liuhua3251/palomar-lean-kit): a command-line tool and
-  agent skill for preparing Lean 4 formalizations for the Palomar Registry. It scaffolds
-  projects, runs the registry's checks locally one Lean process at a time (for 8 GB machines),
-  writes `type_of%` transfer checks against formal-conjectures, and implements the registry's
-  submission protocol. Python standard library only.
-- [lean-conjecture-radar](https://github.com/liuhua3251/lean-conjecture-radar): a zero-dependency
-  CLI and single-file searchable HTML dashboard that indexes a `formal-conjectures` checkout and
-  cross-checks open `up-for-grabs` issues and unsolved proof placeholders against GitHub PRs, the
-  Palomar Registry and public proof aggregators.
+- [palomar-lean-kit](https://github.com/liuhua3251/palomar-lean-kit) (`v0.4.0`): a command-line
+  tool, composite GitHub Action, and agent skill for preparing Lean 4 formalizations for the
+  Palomar Registry. It scaffolds projects, extracts statements from `formal-conjectures`
+  (`extract-fc`), runs serial low-memory checks (`check --full`, `ci-check`), writes `type_of%`
+  transfer checks, and implements the registry's submission protocol. Python standard library only.
+- [lean-conjecture-radar](https://github.com/liuhua3251/lean-conjecture-radar) (`v0.3.0`): a
+  zero-dependency CLI, composite GitHub Action, and single-file searchable HTML dashboard that
+  indexes a `formal-conjectures` checkout, ranks Palomar readiness (`readiness`), and cross-checks
+  open issues against GitHub PRs, the Palomar Registry and public proof aggregators.
+- [lean-dep-lens](https://github.com/liuhua3251/lean-dep-lens) (`v0.1.0`): a zero-dependency
+  Lean 4 / Mathlib import graph, cycle (Tarjan), umbrella-import, and transitive proof-taint
+  analyzer with Mermaid/DOT/ASCII output, serial build-order planner, and composite GitHub Action.
+- [lean-proof-bench](https://github.com/liuhua3251/lean-proof-bench) (`v0.1.0`): a zero-dependency
+  Lean 4 build-time, peak RSS memory (macOS & Linux), and multi-kernel `lake comparator`
+  benchmarking CLI with regression thresholds, SVG bar charts, and composite GitHub Action.
+- [lean-fc-sync](https://github.com/liuhua3251/lean-fc-sync) (`v0.1.0`): a zero-dependency CLI
+  and composite GitHub Action to diff, annotate (`@[formal_proof]`), and track multi-repo drift
+  between standalone Palomar repositories and `google-deepmind/formal-conjectures`.
+- [lean-sorry-tracker](https://github.com/liuhua3251/lean-sorry-tracker) (`v0.1.0`): a
+  zero-dependency Lean 4 proof-completion tracker with git-history burndown SVG charts, PR delta
+  checks, Shields.io endpoint JSON/SVG badges, and composite GitHub Action.
 
 #### Upstream contributions to google-deepmind/formal-conjectures
 
