@@ -13,6 +13,11 @@ The proofs contain no `sorry`, use only the axioms `propext`, `Classical.choice`
 `lake comparator`. They follow the [Palomar Registry](https://palomar-registry.org/)
 Challenge/Solution format.
 
+- [erdos-1125-kemperman-monotonicity](https://github.com/liuhua3251/erdos-1125-kemperman-monotonicity):
+  Erdős Problem 1125, real analysis and functional inequalities. Kemperman's monotonicity theorem
+  for midpoint-convex / Jensen-type inequalities (Lean 4 / Mathlib `v4.36.0`, accepted by Lean,
+  NanoDa and con-ron kernels). Registered as
+  [PALOMAR-2026-12-25-000171](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000171&version=1).
 - [erdos-1127-davies](https://github.com/liuhua3251/erdos-1127-davies):
   Erdős Problem 1127, set theory and discrete geometry. Davies's theorem (1972): assuming the
   continuum hypothesis (𝔠 = ℵ₁), the Euclidean plane ℝ² can be partitioned into countably many
