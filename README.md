@@ -13,6 +13,13 @@ The proofs contain no `sorry`, use only the axioms `propext`, `Classical.choice`
 `lake comparator`. They follow the [Palomar Registry](https://palomar-registry.org/)
 Challenge/Solution format.
 
+- [erdos-902-schutte-tournaments](https://github.com/liuhua3251/erdos-902-schutte-tournaments):
+  Erdős Problem 902, graph theory and combinatorics. Erdős's inductive lower bound
+  $2^{n+1} - 1 \le f(n)$ for Schütte's tournament property $S_n$, existence of an
+  $S_n$-tournament for every $n$ via finite double counting, and the exact value $f(2) = 7$
+  witnessed by the Paley tournament on 7 vertices (Lean 4 / Mathlib `v4.36.0`, accepted by
+  Lean, NanoDa and con-ron kernels). Registered as
+  [PALOMAR-2026-12-25-000197](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000197&version=1).
 - [erdos-1090-monochromatic-lines](https://github.com/liuhua3251/erdos-1090-monochromatic-lines):
   Erdős Problem 1090, Ramsey theory and discrete geometry. Every 2-coloring of a sufficiently
   large finite planar point set contains a monochromatic collinear k-set with no extra points of
