@@ -103,6 +103,12 @@ Challenge/Solution format.
 - [lean-toolchain-diff](https://github.com/liuhua3251/lean-toolchain-diff) (`v0.1.0`): a
   zero-dependency Lean 4 toolchain and `lake-manifest.json` (v7–v10) differ, rebuild-impact
   estimator, and Lean `v4.33`–`v4.36` / Mathlib migration scanner with composite GitHub Action.
+- [lean-palomar-badge](https://github.com/liuhua3251/lean-palomar-badge) (`v0.1.0`): a
+  zero-dependency Palomar Registry verification badge, Shields.io endpoint JSON, light/dark SVG
+  summary card, and portfolio table generator (custom YAML subset parser) with composite GitHub Action.
+- [lean-proof-stats](https://github.com/liuhua3251/lean-proof-stats) (`v0.1.0`): a
+  zero-dependency Lean 4 / Mathlib code, declaration, tactic-histogram, and proof-hotspot analyzer
+  with SVG badges and composite GitHub Action.
 
 #### Upstream contributions to google-deepmind/formal-conjectures
 
