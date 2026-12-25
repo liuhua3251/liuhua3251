@@ -96,6 +96,13 @@ Challenge/Solution format.
 - [lean-doc-coverage](https://github.com/liuhua3251/lean-doc-coverage) (`v0.1.0`): a
   zero-dependency Lean 4 documentation, module-header, Apache-2.0 header, and `@[category]`/`@[AMS]`
   tag coverage tool with broken-reference checks, SVG badge generator, and composite GitHub Action.
+- [lean-lakefile-lint](https://github.com/liuhua3251/lean-lakefile-lint) (`v0.1.0`): a
+  zero-dependency Lean 4 Lake configuration linter (`lakefile.toml`, `lakefile.lean`,
+  `lean-toolchain`, `lake-manifest.json`, Palomar profile, Python 3.9+ TOML subset fallback) with
+  SARIF output and composite GitHub Action.
+- [lean-toolchain-diff](https://github.com/liuhua3251/lean-toolchain-diff) (`v0.1.0`): a
+  zero-dependency Lean 4 toolchain and `lake-manifest.json` (v7–v10) differ, rebuild-impact
+  estimator, and Lean `v4.33`–`v4.36` / Mathlib migration scanner with composite GitHub Action.
 
 #### Upstream contributions to google-deepmind/formal-conjectures
 
