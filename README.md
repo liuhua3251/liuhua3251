@@ -89,6 +89,13 @@ Challenge/Solution format.
 - [lean-ci-matrix](https://github.com/liuhua3251/lean-ci-matrix) (`v0.1.0`): a zero-dependency
   Lean 4 / Palomar GitHub Actions workflow generator, SHA-pin checker, and CI-trap auditor (zero
   PyYAML) with composite GitHub Action.
+- [lean-axiom-guard](https://github.com/liuhua3251/lean-axiom-guard) (`v0.1.0`): a
+  zero-dependency Lean 4 axiom and trust-escape auditor (`sorry`/`admit`/`native_decide`/custom
+  axioms/`unsafe`/`implemented_by`/`extern`/`partial`), `#print axioms` log parser, Palomar
+  `comparator.json` validator, baseline differ, SARIF reporter, and composite GitHub Action.
+- [lean-doc-coverage](https://github.com/liuhua3251/lean-doc-coverage) (`v0.1.0`): a
+  zero-dependency Lean 4 documentation, module-header, Apache-2.0 header, and `@[category]`/`@[AMS]`
+  tag coverage tool with broken-reference checks, SVG badge generator, and composite GitHub Action.
 
 #### Upstream contributions to google-deepmind/formal-conjectures
 
