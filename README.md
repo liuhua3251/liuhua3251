@@ -13,6 +13,14 @@ The proofs contain no `sorry`, use only the axioms `propext`, `Classical.choice`
 `lake comparator`. They follow the [Palomar Registry](https://palomar-registry.org/)
 Challenge/Solution format.
 
+- [erdos-348-complete-deletion](https://github.com/liuhua3251/erdos-348-complete-deletion):
+  Erdős Problem 348. For 0 ≤ m < n, a nondecreasing sequence can remain additively complete
+  after any m deletions and become incomplete after any n deletions exactly when m ≤ 1.
+  Registered as [PALOMAR-2027-01-01-000045](https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-01-000045&version=1).
+- [erdos-346-graham-fibonacci](https://github.com/liuhua3251/erdos-346-graham-fibonacci):
+  Graham's 1964 theorem, a variant of Erdős Problem 346. In every tail of the sequence
+  Fₙ − (−1)ⁿ, every sufficiently large integer is a sum of distinct values from that tail.
+  Registered as [PALOMAR-2027-01-01-000036](https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-01-000036&version=1).
 - [mersenne-rotkiewicz-wieferich](https://github.com/liuhua3251/mersenne-rotkiewicz-wieferich):
   Rotkiewicz's 1965 theorem. If infinitely many Mersenne numbers are squarefree,
   then there are infinitely many non-Wieferich primes. Registered as
