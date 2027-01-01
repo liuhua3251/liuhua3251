@@ -13,6 +13,16 @@ The proofs contain no `sorry`, use only the axioms `propext`, `Classical.choice`
 `lake comparator`. They follow the [Palomar Registry](https://palomar-registry.org/)
 Challenge/Solution format.
 
+- [diophantine-1-3-8-unique](https://github.com/liuhua3251/diophantine-1-3-8-unique):
+  Baker–Davenport (1969) theorem: the Diophantine triple {1, 3, 8} admits no positive integer d
+  other than d = 120 making {1, 3, 8, d} a D(1)-quadruple (every pairwise product plus 1 is a
+  perfect square). Registered as
+  [PALOMAR-2027-01-01-000158](https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-01-000158&version=1).
+- [descartes-cubefree-lt-seven](https://github.com/liuhua3251/descartes-cubefree-lt-seven):
+  Banks–Güloğlu–Nevans–Saidak (2008) theorem: Descartes's spoof odd perfect number
+  198585576189 = 3² · 7² · 11² · 13² · 22021 is the unique cube-free Descartes number with fewer
+  than seven distinct prime factors. Registered as
+  [PALOMAR-2027-01-01-000157](https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-01-000157&version=1).
 - [erdos-348-complete-deletion](https://github.com/liuhua3251/erdos-348-complete-deletion):
   Erdős Problem 348. For 0 ≤ m < n, a nondecreasing sequence can remain additively complete
   after any m deletions and become incomplete after any n deletions exactly when m ≤ 1.
