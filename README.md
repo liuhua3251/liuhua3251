@@ -13,6 +13,10 @@ The proofs contain no `sorry`, use only the axioms `propext`, `Classical.choice`
 `lake comparator`. They follow the [Palomar Registry](https://palomar-registry.org/)
 Challenge/Solution format.
 
+- [mersenne-rotkiewicz-wieferich](https://github.com/liuhua3251/mersenne-rotkiewicz-wieferich):
+  Rotkiewicz's 1965 theorem. If infinitely many Mersenne numbers are squarefree,
+  then there are infinitely many non-Wieferich primes. Registered as
+  [PALOMAR-2027-01-01-000006](https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-01-000006&version=1).
 - [erdos-834-hypergraph-critical](https://github.com/liuhua3251/erdos-834-hypergraph-critical):
   Erdős Problem 834, Part (ii), hypergraph coloring and combinatorics. Explicit 3-uniform
   hypergraph on 9 vertices with 22 edges, chromatic number 3, edge- and vertex-criticality for
