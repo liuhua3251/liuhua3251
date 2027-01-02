@@ -13,6 +13,11 @@ The proofs contain no `sorry`, use only the axioms `propext`, `Classical.choice`
 `lake comparator`. They follow the [Palomar Registry](https://palomar-registry.org/)
 Challenge/Solution format.
 
+- [green-8-fox-tower](https://github.com/liuhua3251/green-8-fox-tower):
+  Ben Green's Open Problem 8 (Fox's linear-height tower bound for Schur's removal problem on
+  {1, …, N}, combining Fox's entropy-increment tripartite triangle removal lemma with the
+  Král'–Serra–Vena Cayley graph reduction). Registered as
+  [PALOMAR-2027-01-02-000076](https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-02-000076&version=1).
 - [green-90-construction](https://github.com/liuhua3251/green-90-construction):
   Ben Green's Open Problem 90 (constructive direction, Proposition 3.1 of Ma–Tang–Xu,
   arXiv:2605.13454): every positive integer cutoff K(p) = o(log p) admits subsets Aₚ ⊆ ℤ/pℤ with
