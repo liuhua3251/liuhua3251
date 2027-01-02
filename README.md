@@ -13,6 +13,12 @@ The proofs contain no `sorry`, use only the axioms `propext`, `Classical.choice`
 `lake comparator`. They follow the [Palomar Registry](https://palomar-registry.org/)
 Challenge/Solution format.
 
+- [green-90-construction](https://github.com/liuhua3251/green-90-construction):
+  Ben Green's Open Problem 90 (constructive direction, Proposition 3.1 of Ma–Tang–Xu,
+  arXiv:2605.13454): every positive integer cutoff K(p) = o(log p) admits subsets Aₚ ⊆ ℤ/pℤ with
+  asymptotic density 1/2 and uniformly vanishing normalized affine symmetric-difference error.
+  Registered as
+  [PALOMAR-2027-01-02-000041](https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-02-000041&version=1).
 - [green-90-obstruction](https://github.com/liuhua3251/green-90-obstruction):
   Ben Green's Open Problem 90 (obstruction, Proposition 2.1 of Ma–Tang–Xu, arXiv:2605.13454):
   for every fixed c > 0 there exists ε > 0 such that for all sufficiently large primes p, every
