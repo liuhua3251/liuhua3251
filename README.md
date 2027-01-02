@@ -13,6 +13,17 @@ The proofs contain no `sorry`, use only the axioms `propext`, `Classical.choice`
 `lake comparator`. They follow the [Palomar Registry](https://palomar-registry.org/)
 Challenge/Solution format.
 
+- [green-90-obstruction](https://github.com/liuhua3251/green-90-obstruction):
+  Ben Green's Open Problem 90 (obstruction, Proposition 2.1 of Ma–Tang–Xu, arXiv:2605.13454):
+  for every fixed c > 0 there exists ε > 0 such that for all sufficiently large primes p, every
+  cutoff K ≥ c log p and every subset A ⊆ ℤ/pℤ with ||A|/p − 1/2| ≤ ε has normalized maximum
+  affine symmetric-difference error strictly exceeding ε. Registered as
+  [PALOMAR-2027-01-02-000027](https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-02-000027&version=1).
+- [green-89-majority-lower-bound](https://github.com/liuhua3251/green-89-majority-lower-bound):
+  Ben Green's Open Problem 89 variant (Iyer–Whitmeyer, Lemma 4.11): for c = 1/100 and arbitrarily
+  small tolerances ε > 0, the strict majority set in an odd-dimensional binary cube forces every
+  ε-codimension-1-stable linear subspace to have codimension at least c / ε. Registered as
+  [PALOMAR-2027-01-02-000026](https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-02-000026&version=1).
 - [diophantine-1-3-8-unique](https://github.com/liuhua3251/diophantine-1-3-8-unique):
   Baker–Davenport (1969) theorem: the Diophantine triple {1, 3, 8} admits no positive integer d
   other than d = 120 making {1, 3, 8, d} a D(1)-quadruple (every pairwise product plus 1 is a
